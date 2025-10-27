@@ -1,0 +1,36 @@
+.contenedor-subir {
+  padding: 2rem;
+  max-width: 500px;
+  margin: auto;
+  background-color: #f4f4f4;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-subir {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.formulario-subir {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.mensaje-subir {
+  margin-top: 1rem;
+  color: #444;
+  font-style: italic;
+}
+
+.cuadro-estilo {
+  background-color: #c0392b;
+  color: white;
+  padding: 12px;
+  margin-top: 1rem;
+  border-radius: 4px;
+  font-weight: bold;
+  text-align: center;
+}
